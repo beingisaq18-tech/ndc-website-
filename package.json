@@ -1,0 +1,1 @@
+{"name":"ndc-website","version":"1.0.0","private":true,"description":"National Degree College, Hosapete","scripts":{"start":"node server.js"},"engines":{"node":">=18"}}
